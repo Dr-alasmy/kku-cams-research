@@ -331,8 +331,11 @@ function applyLang() {
 }
 /* logos: shown when the official files are placed in assets/logos/ */
 document.querySelectorAll('.logo-ph[data-src]').forEach(ph => {
+  const srcs = ph.dataset.src.split(' ');
   const img = new Image(); img.className = 'logo'; img.alt = ph.textContent;
-  img.onload = () => ph.replaceWith(img); img.src = ph.dataset.src;
+  img.onload = () => ph.replaceWith(img);
+  img.onerror = () => { if (srcs.length) img.src = srcs.shift(); };
+  img.src = srcs.shift();
 });
 $('#lang').onclick = () => { L = L === 'en' ? 'ar' : 'en'; try { localStorage.setItem('cams-lang', L); } catch (e) {} applyLang(); route(); };
 $('#y1').onchange = e => { y1 = +e.target.value; if (y1 > y2) { y2 = y1; ySel(); } route(); };

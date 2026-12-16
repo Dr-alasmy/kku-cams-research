@@ -17,7 +17,7 @@ A paper counts when at least one author's printed affiliation names the College 
 | File | Purpose |
 |---|---|
 | `index.html`, `assets/` | The site |
-| `assets/logos/kku.png`, `assets/logos/cams.png` | **Place the official logos here** (PNG, transparent or white background). Until then the header shows placeholders. |
+| `assets/logos/kku.svg`, `assets/logos/cams.svg` (or `.png`) | Official logos. The KKU logo is in place; add the college logo as `cams.svg` or `cams.png`. |
 | `data/faculty.json` | Departments and current faculty (edit when staff change; add `aliases` for other spellings) |
 | `data/publications.json`, `data/publications.js` | Generated data (do not edit by hand) |
 | `data/imports/` | Optional Scopus CSV / Web of Science exports |
@@ -48,6 +48,6 @@ OpenAlex (main source), PubMed, Europe PMC and Crossref are queried by affiliati
 
 - **التحديث التلقائي:** شهرياً عبر GitHub Actions، أو يدوياً من تبويب Actions.
 - **التحديث اليدوي:** شغّل `python3 scripts/update_data.py` ثم ارفع التغييرات.
-- **الشعارات:** ضع الشعارات الرسمية في `assets/logos/kku.png` و `assets/logos/cams.png`.
+- **الشعارات:** شعار الجامعة موجود في `assets/logos/kku.svg`، وأضف شعار الكلية باسم `assets/logos/cams.svg` أو `cams.png`.
 - **أعضاء هيئة التدريس:** عدّل `data/faculty.json` عند تغيّر الأعضاء.
 - **سكوبس وويب أوف ساينس:** ضع ملفات التصدير في `data/imports/` لتُدمج في التحديث التالي.
