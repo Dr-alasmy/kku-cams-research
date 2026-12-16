@@ -1,0 +1,4 @@
+{
+  "_note": "Add publications that the automatic sources miss. Each entry needs a title, year and the names of the college authors (cams_authors). 'dept' is one of CLS, RAD, MRS, BMS, BMET. Delete the example entry before use.",
+  "publications": []
+}

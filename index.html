@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CAMS research dashboard</title>
+<meta name="claude:search" content="An interactive bilingual (English and Arabic) research publications dashboard for the College of Applied Medical Sciences at King Khalid University, main campus in Abha. Visitors browse totals, yearly trends, departments, faculty members and a searchable list of publications gathered from open bibliographic databases. Formal green and gold design with an Arabic right-to-left mode.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="logos">
+      <span class="logo-ph" id="logo-kku" data-src="assets/logos/kku.png" data-i18n="logoKku">KKU logo</span>
+      <span class="logo-ph" id="logo-cams" data-src="assets/logos/cams.png" data-i18n="logoCams">CAMS logo</span>
+    </div>
+    <div class="titles">
+      <div class="uni" data-i18n="uni">King Khalid University</div>
+      <h1 data-i18n="college">College of Applied Medical Sciences</h1>
+      <div class="sub" data-i18n="sub">Research publications dashboard</div>
+    </div>
+    <button class="lang" id="lang" type="button">العربية</button>
+  </div>
+</header>
+<nav class="tabs" aria-label="Sections">
+  <div class="wrap">
+    <a href="#overview" data-v="overview" data-i18n="tOverview">Overview</a>
+    <a href="#departments" data-v="departments" data-i18n="tDepts">Departments</a>
+    <a href="#faculty" data-v="faculty" data-i18n="tFaculty">Researchers</a>
+    <a href="#publications" data-v="publications" data-i18n="tPubs">Publications</a>
+    <a href="#about" data-v="about" data-i18n="tAbout">Data and method</a>
+    <label class="yr"><span data-i18n="years">Years</span>
+      <select id="y1" aria-label="From year"></select><span>–</span><select id="y2" aria-label="To year"></select>
+    </label>
+  </div>
+</nav>
+<main class="wrap" id="main">
+  <p id="loading">Loading publications…</p>
+  <section class="view" id="v-overview"></section>
+  <section class="view" id="v-departments"></section>
+  <section class="view" id="v-dept"></section>
+  <section class="view" id="v-faculty"></section>
+  <section class="view" id="v-person"></section>
+  <section class="view" id="v-publications"></section>
+  <section class="view" id="v-about"></section>
+</main>
+<footer>
+  <div class="wrap">
+    <span data-i18n="foot">College of Applied Medical Sciences, King Khalid University, Abha</span>
+    <span><span data-i18n="updated">Data updated</span>: <span id="upd"></span></span>
+  </div>
+</footer>
+<script src="data/publications.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
