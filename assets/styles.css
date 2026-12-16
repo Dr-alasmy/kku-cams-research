@@ -139,5 +139,9 @@ footer a{color:#fff}
   .stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--muted)}
   .stack td:empty{display:none}
   .logo,.logo-ph{height:48px}
+  nav.tabs .wrap{flex-wrap:wrap;overflow:visible;gap:0}
+  nav.tabs a{padding:10px 9px}
+  .yr{margin-inline-start:0;width:100%;padding-bottom:8px}
+  nav.tabs{position:static}
 }
 @media print{nav.tabs,.tools,.pager,.lang{display:none}section.view{display:block}}
